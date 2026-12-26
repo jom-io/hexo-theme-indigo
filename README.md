@@ -27,3 +27,9 @@ Material Design 风格的Hexo主题，基于 Hexo 3.0+ 制作。 [Preview](http:
 升级前请仔细查看更改内容，如非必要可不升级。
 
 [ChangeLog](https://github.com/yscoder/hexo-theme-indigo/releases)
+
+## 本分支的许可
+
+上游代码沿用 [Unlicense](LICENSE)。[此前版本](https://github.com/jom-io/hexo-theme-indigo/tree/9ae86f5999099f1578442a4ea7c86ad243660817) 的授权保持不变。
+
+自本声明加入之日起，`jom-io` 在此分支新增且拥有版权的内容适用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSES/MITNC-1.0.txt)。第三方内容保留各自的许可。
